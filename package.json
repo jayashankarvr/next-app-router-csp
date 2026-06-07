@@ -1,6 +1,6 @@
 {
   "name": "next-app-router-csp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Strict CSP (no unsafe-inline) for statically generated Next.js App Router pages, without forcing dynamic rendering.",
   "type": "module",
   "scripts": {
@@ -23,12 +23,12 @@
   "author": "jayashankarvr",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/jayashankarvr/next-app-router-csp.git"
+    "url": "git+https://github.com/blinkingbit-oss/next-app-router-csp.git"
   },
   "bugs": {
-    "url": "https://github.com/jayashankarvr/next-app-router-csp/issues"
+    "url": "https://github.com/blinkingbit-oss/next-app-router-csp/issues"
   },
-  "homepage": "https://github.com/jayashankarvr/next-app-router-csp#readme",
+  "homepage": "https://github.com/blinkingbit-oss/next-app-router-csp#readme",
   "keywords": [
     "nextjs",
     "app-router",
